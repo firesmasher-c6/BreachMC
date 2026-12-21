@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 10 170 180" width="170" height="180" role="img" aria-label="BreachMC">
+  <title>BreachMC</title>
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#7E22CE"/>
+    </linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#581C87"/>
+    </linearGradient>
+    <clipPath id="hex">
+      <polygon points="100,20 169.3,60 169.3,140 100,180 30.7,140 30.7,60"/>
+    </clipPath>
+  </defs>
+
+  <g transform="translate(-5,-2)">
+    <g clip-path="url(#hex)">
+      <polygon fill="url(#l)" points="0,0 150,10 122,62 138,84 104,112 118,132 76,190 0,200"/>
+    </g>
+  </g>
+  <g transform="translate(5,2)">
+    <g clip-path="url(#hex)">
+      <polygon fill="url(#r)" points="150,10 210,0 210,200 76,190 118,132 104,112 138,84 122,62"/>
+    </g>
+  </g>
+</svg>
